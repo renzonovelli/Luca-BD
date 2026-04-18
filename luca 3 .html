@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luca turns 3! 🏎️</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #FFF8E7;
+      min-height: 100vh;
+      padding: 20px;
+      color: #000;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #FFF8E7;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    }
+
+    /* HERO */
+    .hero {
+      background: #C8102E;
+      padding: 2.5rem 1.5rem 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .checkered {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 24px;
+      background-image:
+        linear-gradient(45deg, #000 25%, transparent 25%),
+        linear-gradient(-45deg, #000 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #000 75%),
+        linear-gradient(-45deg, transparent 75%, #000 75%);
+      background-size: 24px 24px;
+      background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+      background-color: #fff;
+    }
+
+    .hero-inner { margin-top: 1.5rem; }
+
+    .hero-kicker {
+      font-size: 14px;
+      color: #FFE27A;
+      margin-bottom: 8px;
+      letter-spacing: 2px;
+      font-weight: 500;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: #fff;
+      line-height: 1;
+      font-weight: 700;
+    }
+
+    .hero-sub {
+      font-size: 18px;
+      color: #FFE27A;
+      margin-top: 12px;
+    }
+
+    .car-svg {
+      width: 260px;
+      margin: 1.5rem auto 0;
+      display: block;
+    }
+
+    /* DETAILS */
+    .details {
+      padding: 2rem 1.5rem;
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin-bottom: 1.5rem;
+    }
+
+    .detail-card {
+      background: #fff;
+      border: 2px solid #000;
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .detail-icon { font-size: 28px; margin-bottom: 4px; }
+
+    .detail-label {
+      font-size: 12px;
+      color: #666;
+      margin-bottom: 4px;
+      letter-spacing: 1px;
+      font-weight: 500;
+    }
+
+    .detail-main {
+      font-size: 15px;
+      font-weight: 600;
+      color: #000;
+    }
+
+    .detail-sub {
+      font-size: 13px;
+      margin-top: 2px;
+      color: #555;
+    }
+
+    /* SCHEDULE */
+    .schedule {
+      background: #fff;
+      border: 2px solid #000;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .schedule h2 {
+      color: #C8102E;
+      text-align: center;
+      margin-bottom: 1rem;
+      font-size: 22px;
+    }
+
+    .schedule-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px dashed #ccc;
+    }
+
+    .schedule-item:last-child { border-bottom: none; }
+
+    .schedule-time {
+      background: #C8102E;
+      color: #fff;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+
+    .schedule-text { font-size: 15px; color: #000; }
+
+    /* RSVP */
+    .rsvp { text-align: center; }
+
+    .rsvp-btn {
+      background: #000;
+      color: #FFE27A;
+      border: none;
+      padding: 16px 36px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      letter-spacing: 1px;
+      text-decoration: none;
+      display: inline-block;
+      transition: transform 0.2s;
+    }
+
+    .rsvp-btn:hover { transform: scale(1.05); }
+
+    .rsvp-note {
+      font-size: 13px;
+      color: #666;
+      margin-top: 12px;
+    }
+
+    .footer-checkered {
+      margin-top: 2rem;
+      height: 16px;
+      background-image:
+        linear-gradient(45deg, #000 25%, transparent 25%),
+        linear-gradient(-45deg, #000 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #000 75%),
+        linear-gradient(-45deg, transparent 75%, #000 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+      background-color: #fff;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 36px; }
+      body { padding: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="checkered"></div>
+      <div class="hero-inner">
+        <p class="hero-kicker">START YOUR ENGINES</p>
+        <h1>Luca turns 3!</h1>
+        <p class="hero-sub">A racing birthday party</p>
+      </div>
+
+      <svg class="car-svg" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+        <path d="M 30 80 L 50 50 Q 60 40 75 40 L 180 40 Q 195 40 210 50 L 240 70 L 270 75 Q 278 76 278 85 L 278 92 L 25 92 Q 22 92 22 85 Z" fill="#FFE27A" stroke="#000" stroke-width="2.5"/>
+        <path d="M 90 50 L 170 50 Q 180 50 188 58 L 200 68 L 85 68 Z" fill="#7EC8E3" stroke="#000" stroke-width="2"/>
+        <circle cx="130" cy="75" r="14" fill="#fff" stroke="#000" stroke-width="2.5"/>
+        <text x="130" y="82" text-anchor="middle" font-size="18" font-weight="700" fill="#C8102E">3</text>
+        <circle cx="255" cy="78" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+        <rect x="40" y="83" width="220" height="3" fill="#C8102E"/>
+        <circle cx="75" cy="92" r="16" fill="#222" stroke="#000" stroke-width="2"/>
+        <circle cx="75" cy="92" r="7" fill="#888"/>
+        <circle cx="220" cy="92" r="16" fill="#222" stroke="#000" stroke-width="2"/>
+        <circle cx="220" cy="92" r="7" fill="#888"/>
+        <line x1="0" y1="55" x2="20" y2="55" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <line x1="0" y1="70" x2="15" y2="70" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <line x1="5" y1="85" x2="18" y2="85" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- DETAILS -->
+    <div class="details">
+      <div class="details-grid">
+        <div class="detail-card">
+          <div class="detail-icon">📅</div>
+          <div class="detail-label">WHEN</div>
+          <div class="detail-main">Saturday</div>
+          <div class="detail-sub">3:00 PM</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">📍</div>
+          <div class="detail-label">WHERE</div>
+          <div class="detail-main">The Speedway</div>
+          <div class="detail-sub">(your address)</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">🏁</div>
+          <div class="detail-label">DRESS CODE</div>
+          <div class="detail-main">Racing gear</div>
+          <div class="detail-sub">Helmets welcome!</div>
+        </div>
+      </div>
+
+      <!-- SCHEDULE -->
+      <div class="schedule">
+        <h2>🏁 Race day schedule</h2>
+        <div class="schedule-item">
+          <div class="schedule-time">3:00</div>
+          <div class="schedule-text">Drivers arrive & pit stop snacks</div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-time">3:30</div>
+          <div class="schedule-text">Race car games & treasure hunt</div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-time">4:15</div>
+          <div class="schedule-text">Birthday cake & candles 🎂</div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-time">5:00</div>
+          <div class="schedule-text">Victory lap & goodie bags</div>
+        </div>
+      </div>
+
+      <!-- RSVP -->
+      <div class="rsvp">
+        <a href="mailto:your-email@example.com?subject=RSVP%20for%20Luca's%203rd%20Birthday" class="rsvp-btn">RSVP TO RACE →</a>
+        <p class="rsvp-note">Text the pit crew (parents) by Friday</p>
+      </div>
+
+      <div class="footer-checkered"></div>
+    </div>
+
+  </div>
+</body>
+</html>
